@@ -3,7 +3,7 @@
 
 package:
   name: r-sdtmchecks
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 805282dde979095cfe160092a5342c6ec85dc3c2129ec8881d12abfd9cdff636
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
